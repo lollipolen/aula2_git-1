@@ -26,3 +26,10 @@ git branch nome_que_voce_quiser
  ex mudar
  git checkout v2
 
+### frameworks
+https://getbootstrap.com/docs/5.3/components/card/
+https://bulma.io/
+https://materializecss.com/
+
+### consultas p/ codigos
+https://www.w3schools.com/
